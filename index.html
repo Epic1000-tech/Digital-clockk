@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="clock-card">
+    <h1>Digital Clock</h1>
+
+    <div class="time" role="timer" aria-live="off">
+      <span id="time">--:--:--</span>
+      <span id="ampm" class="ampm"></span>
+    </div>
+    <div id="date" class="date">Loading…</div>
+    <div id="zone-label" class="zone-label"></div>
+
+    <div class="controls">
+      <label for="timezone">Time zone</label>
+      <select id="timezone"></select>
+
+      <button id="format-toggle" type="button" aria-pressed="false">Switch to 24-hour</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
